@@ -20,9 +20,10 @@ Thumbs.db
 
 # Outputs written by wakepost (CSV / PNG); keep them out of the repository
 out/
-loss_kick_factors.csv
+loss_kick_factors*.csv
 wake_*.csv
-wakes_*.png
+wakes*.png
+pseudo_green/
 
 # Simulation data and solver output (large; not version-controlled)
 results/
@@ -36,3 +37,8 @@ SOLVER-LOGFILE
 POSTP-LOGFILE
 Batch_Job_Current_Status
 *.o[0-9]*
+
+# IW2D / ECHO3D / CST raw output
+*.dat
+wake/
+*.bin
