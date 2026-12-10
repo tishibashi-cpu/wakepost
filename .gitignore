@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Outputs written by wakepost (CSV / PNG); keep them out of the repository
+out/
+loss_kick_factors.csv
+wake_*.csv
+wakes_*.png
+
+# Simulation data and solver output (large; not version-controlled)
+results/
+*.zip
+scratch.*
+outfile
+zzz-scratch*
+WHAT-GDFIDL-DID-SPIT-OUT
+WHAT-PP-DID-SPIT-OUT
+SOLVER-LOGFILE
+POSTP-LOGFILE
+Batch_Job_Current_Status
+*.o[0-9]*
